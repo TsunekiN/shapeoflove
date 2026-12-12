@@ -1,0 +1,111 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+The label ch3_golf is defined twice, at File "game/chapter3.rpy", line 29:
+and File "game/tomomi/tomomi_ch1.rpy", line 52:
+label ch3_golf:
+
+
+The label ch3_bar is defined twice, at File "game/chapter3.rpy", line 83:
+and File "game/tomomi/tomomi_ch1.rpy", line 105:
+label ch3_bar:
+
+
+The label ch3_living is defined twice, at File "game/chapter3.rpy", line 117:
+and File "game/tomomi/tomomi_ch1.rpy", line 139:
+label ch3_living:
+
+
+The label ch3_aftermath is defined twice, at File "game/chapter3.rpy", line 235:
+and File "game/tomomi/tomomi_ch1.rpy", line 257:
+label ch3_aftermath:
+
+
+The label ch4_threat is defined twice, at File "game/chapter4.rpy", line 27:
+and File "game/tomomi/tomomi_ch2.rpy", line 27:
+label ch4_threat:
+
+
+The label ch4_second_night is defined twice, at File "game/chapter4.rpy", line 65:
+and File "game/tomomi/tomomi_ch2.rpy", line 65:
+label ch4_second_night:
+
+
+The label ch4_withdrawal is defined twice, at File "game/chapter4.rpy", line 108:
+and File "game/tomomi/tomomi_ch2.rpy", line 108:
+label ch4_withdrawal:
+
+
+The label ch4_plea is defined twice, at File "game/chapter4.rpy", line 139:
+and File "game/tomomi/tomomi_ch2.rpy", line 139:
+label ch4_plea:
+
+
+The label ch4_abyss is defined twice, at File "game/chapter4.rpy", line 198:
+and File "game/tomomi/tomomi_ch2.rpy", line 198:
+label ch4_abyss:
+
+
+The label ch4_taxi_dawn is defined twice, at File "game/chapter4.rpy", line 230:
+and File "game/tomomi/tomomi_ch2.rpy", line 228:
+label ch4_taxi_dawn:
+
+
+The label ch2_corridor is defined twice, at File "game/chapter2.rpy", line 28:
+and File "game/tomomi/tomomi_ch3.rpy", line 28:
+label ch2_corridor:
+
+
+The label ch2_bedroom is defined twice, at File "game/chapter2.rpy", line 119:
+and File "game/tomomi/tomomi_ch3.rpy", line 126:
+label ch2_bedroom:
+
+
+The label ch2_morning_office is defined twice, at File "game/chapter2.rpy", line 227:
+and File "game/tomomi/tomomi_ch3.rpy", line 234:
+label ch2_morning_office:
+
+
+The label ch1_start is defined twice, at File "game/chapter1.rpy", line 3:
+and File "game/tsuneki/tsuneki_ch1.rpy", line 3:
+label ch1_start:
+
+
+The label ch1_cafe is defined twice, at File "game/chapter1.rpy", line 13:
+and File "game/tsuneki/tsuneki_ch1.rpy", line 13:
+label ch1_cafe:
+
+
+The label ch1_hotel_entrance is defined twice, at File "game/chapter1.rpy", line 103:
+and File "game/tsuneki/tsuneki_ch1.rpy", line 103:
+label ch1_hotel_entrance:
+
+
+The label ch1_hotel_room is defined twice, at File "game/chapter1.rpy", line 127:
+and File "game/tsuneki/tsuneki_ch1.rpy", line 127:
+label ch1_hotel_room:
+
+
+The label ch1_parting is defined twice, at File "game/chapter1.rpy", line 242:
+and File "game/tsuneki/tsuneki_ch1.rpy", line 242:
+label ch1_parting:
+
+
+The label ch1_ending_stay is defined twice, at File "game/chapter1.rpy", line 286:
+and File "game/tsuneki/tsuneki_ch1.rpy", line 286:
+label ch1_ending_stay:
+
+
+The label ch1_ending_follow is defined twice, at File "game/chapter1.rpy", line 318:
+and File "game/tsuneki/tsuneki_ch1.rpy", line 318:
+label ch1_ending_follow:
+
+
+The label ch1_epilogue is defined twice, at File "game/chapter1.rpy", line 375:
+and File "game/tsuneki/tsuneki_ch1.rpy", line 375:
+label ch1_epilogue:
+
+
+Ren'Py Version: Ren'Py 8.6.3.26113006+nightly
+Fri Dec  4 02:02:53 2026
